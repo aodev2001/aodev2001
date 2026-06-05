@@ -1,12 +1,14 @@
-## 👋 سلام! من آریان هستم
+## 👋 Hi there! I'm Arian
 
-### 👨‍💻 درباره من
-- 🔭 در حال یادگیری فرانت‌اند و ساختن پروژه‌های کاربردی
-- 🌱 مسیر یادگیری: HTML, CSS, Tailwind, Bootstrap, JavaScript
-- 🎯 هدف: تبدیل شدن به یک توسعه‌دهنده فرانت‌اند حرفه‌ای
+### 👨‍💻 About Me
+- 🔭 I'm currently learning Front-End development and building practical projects.
+- 🌱 My learning path: HTML, CSS, Tailwind, Bootstrap, JavaScript
+- 🎯 Goal: To become a professional Front-End developer.
 
-### 🛠️ مهارت‌های من
+### 🛠️ My Skills
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,git,linux)](https://skillicons.dev)
 
-### 📫 چطور با من ارتباط برقرار کنی؟
-- اینجا در گیت‌هاب خوشحال می‌شم نظر یا پیشنهادت رو ببینم.
+### 📫 How to reach me
+- Feel free to check out my repositories or leave a comment!
+
+🇮🇷 [Read this page in Persian (فارسی)](README.fa.md)
